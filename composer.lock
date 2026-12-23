@@ -63,16 +63,16 @@
         },
         {
             "name": "aws/aws-sdk-php",
-            "version": "3.415.4",
+            "version": "3.415.5",
             "source": {
                 "type": "git",
                 "url": "https://github.com/aws/aws-sdk-php.git",
-                "reference": "88f52608a490c28850bdc264bf60019ad925308a"
+                "reference": "4d2cc875d78f881835ee494b771e589105fce0a9"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/aws/aws-sdk-php/zipball/88f52608a490c28850bdc264bf60019ad925308a",
-                "reference": "88f52608a490c28850bdc264bf60019ad925308a",
+                "url": "https://api.github.com/repos/aws/aws-sdk-php/zipball/4d2cc875d78f881835ee494b771e589105fce0a9",
+                "reference": "4d2cc875d78f881835ee494b771e589105fce0a9",
                 "shasum": ""
             },
             "require": {
@@ -154,10 +154,10 @@
             "support": {
                 "forum": "https://github.com/aws/aws-sdk-php/discussions",
                 "issues": "https://github.com/aws/aws-sdk-php/issues",
-                "source": "https://github.com/aws/aws-sdk-php/tree/3.415.4"
+                "source": "https://github.com/aws/aws-sdk-php/tree/3.415.5"
             },
-            "time": "2026-12-21T19:04:10+00:00",
-            "published-time": "2026-12-21T19:11:45+00:00"
+            "time": "2026-12-22T19:03:20+00:00",
+            "published-time": "2026-12-22T19:11:08+00:00"
         },
         {
             "name": "brick/math",
@@ -5025,16 +5025,16 @@
         },
         {
             "name": "spatie/robots-txt",
-            "version": "2.7.2",
+            "version": "2.7.3",
             "source": {
                 "type": "git",
                 "url": "https://github.com/spatie/robots-txt.git",
-                "reference": "2e3a90ec7d05ed9e6b8380029ed334d6bcb515bc"
+                "reference": "4dea640b4bd63448a27e8a69cebe5a2a3128f9ae"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/spatie/robots-txt/zipball/2e3a90ec7d05ed9e6b8380029ed334d6bcb515bc",
-                "reference": "2e3a90ec7d05ed9e6b8380029ed334d6bcb515bc",
+                "url": "https://api.github.com/repos/spatie/robots-txt/zipball/4dea640b4bd63448a27e8a69cebe5a2a3128f9ae",
+                "reference": "4dea640b4bd63448a27e8a69cebe5a2a3128f9ae",
                 "shasum": ""
             },
             "require": {
@@ -5069,7 +5069,7 @@
             ],
             "support": {
                 "issues": "https://github.com/spatie/robots-txt/issues",
-                "source": "https://github.com/spatie/robots-txt/tree/2.7.2"
+                "source": "https://github.com/spatie/robots-txt/tree/2.7.3"
             },
             "funding": [
                 {
@@ -5081,8 +5081,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-12-17T12:10:08+00:00",
-            "published-time": "2026-12-17T12:11:08+00:00"
+            "time": "2026-12-23T09:51:46+00:00",
+            "published-time": "2026-12-23T09:51:51+00:00"
         },
         {
             "name": "spatie/security-advisories-health-check",
@@ -10559,16 +10559,16 @@
         },
         {
             "name": "pestphp/pest-plugin-profanity",
-            "version": "v5.0.2",
+            "version": "v5.0.3",
             "source": {
                 "type": "git",
                 "url": "https://github.com/pestphp/pest-plugin-profanity.git",
-                "reference": "7bf87b2bf4a7a5994e094ddb9810990d38635727"
+                "reference": "e9fbfa7b719966ccce38d752fd48a61fd71da81b"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/pestphp/pest-plugin-profanity/zipball/7bf87b2bf4a7a5994e094ddb9810990d38635727",
-                "reference": "7bf87b2bf4a7a5994e094ddb9810990d38635727",
+                "url": "https://api.github.com/repos/pestphp/pest-plugin-profanity/zipball/e9fbfa7b719966ccce38d752fd48a61fd71da81b",
+                "reference": "e9fbfa7b719966ccce38d752fd48a61fd71da81b",
                 "shasum": ""
             },
             "require": {
@@ -10613,10 +10613,10 @@
                 "unit"
             ],
             "support": {
-                "source": "https://github.com/pestphp/pest-plugin-profanity/tree/v5.0.2"
+                "source": "https://github.com/pestphp/pest-plugin-profanity/tree/v5.0.3"
             },
-            "time": "2026-11-28T17:40:02+00:00",
-            "published-time": "2026-12-06T18:27:13+00:00"
+            "time": "2026-12-22T16:16:09+00:00",
+            "published-time": "2026-12-23T14:38:26+00:00"
         },
         {
             "name": "phar-io/manifest",
