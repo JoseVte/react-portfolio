@@ -63,16 +63,16 @@
         },
         {
             "name": "aws/aws-sdk-php",
-            "version": "3.415.5",
+            "version": "3.415.6",
             "source": {
                 "type": "git",
                 "url": "https://github.com/aws/aws-sdk-php.git",
-                "reference": "4d2cc875d78f881835ee494b771e589105fce0a9"
+                "reference": "ab74d191e79ed3cd940025e3d79f16786dfd03be"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/aws/aws-sdk-php/zipball/4d2cc875d78f881835ee494b771e589105fce0a9",
-                "reference": "4d2cc875d78f881835ee494b771e589105fce0a9",
+                "url": "https://api.github.com/repos/aws/aws-sdk-php/zipball/ab74d191e79ed3cd940025e3d79f16786dfd03be",
+                "reference": "ab74d191e79ed3cd940025e3d79f16786dfd03be",
                 "shasum": ""
             },
             "require": {
@@ -154,10 +154,10 @@
             "support": {
                 "forum": "https://github.com/aws/aws-sdk-php/discussions",
                 "issues": "https://github.com/aws/aws-sdk-php/issues",
-                "source": "https://github.com/aws/aws-sdk-php/tree/3.415.5"
+                "source": "https://github.com/aws/aws-sdk-php/tree/3.415.6"
             },
-            "time": "2026-12-22T19:03:20+00:00",
-            "published-time": "2026-12-22T19:11:08+00:00"
+            "time": "2026-12-23T19:03:15+00:00",
+            "published-time": "2026-12-23T19:10:53+00:00"
         },
         {
             "name": "brick/math",
@@ -2102,16 +2102,16 @@
         },
         {
             "name": "league/commonmark",
-            "version": "2.11.1",
+            "version": "2.11.4",
             "source": {
                 "type": "git",
                 "url": "https://github.com/thephpleague/commonmark.git",
-                "reference": "8e4f42619bc20a38add5d6b901420d5fea19b98d"
+                "reference": "40183ae4b7f5c89f504adce530d2f3925faff961"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/thephpleague/commonmark/zipball/8e4f42619bc20a38add5d6b901420d5fea19b98d",
-                "reference": "8e4f42619bc20a38add5d6b901420d5fea19b98d",
+                "url": "https://api.github.com/repos/thephpleague/commonmark/zipball/40183ae4b7f5c89f504adce530d2f3925faff961",
+                "reference": "40183ae4b7f5c89f504adce530d2f3925faff961",
                 "shasum": ""
             },
             "require": {
@@ -2201,8 +2201,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-12-22T01:44:06+00:00",
-            "published-time": "2026-12-22T01:50:10+00:00"
+            "time": "2026-12-24T17:52:04+00:00",
+            "published-time": "2026-12-24T17:59:10+00:00"
         },
         {
             "name": "league/config",
@@ -4599,16 +4599,16 @@
         },
         {
             "name": "spatie/laravel-health",
-            "version": "1.43.0",
+            "version": "1.44.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/spatie/laravel-health.git",
-                "reference": "0cb34a6c0b77087c54285203a6a799cba8703c41"
+                "reference": "dcab1fc4066b9e62533d788bc39e59ab34bbb81b"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/spatie/laravel-health/zipball/0cb34a6c0b77087c54285203a6a799cba8703c41",
-                "reference": "0cb34a6c0b77087c54285203a6a799cba8703c41",
+                "url": "https://api.github.com/repos/spatie/laravel-health/zipball/dcab1fc4066b9e62533d788bc39e59ab34bbb81b",
+                "reference": "dcab1fc4066b9e62533d788bc39e59ab34bbb81b",
                 "shasum": ""
             },
             "require": {
@@ -4682,7 +4682,7 @@
             ],
             "support": {
                 "issues": "https://github.com/spatie/laravel-health/issues",
-                "source": "https://github.com/spatie/laravel-health/tree/1.43.0"
+                "source": "https://github.com/spatie/laravel-health/tree/1.44.0"
             },
             "funding": [
                 {
@@ -4690,8 +4690,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-12-21T17:49:32+00:00",
-            "published-time": "2026-12-21T17:54:39+00:00"
+            "time": "2026-12-24T12:37:16+00:00",
+            "published-time": "2026-12-24T12:51:34+00:00"
         },
         {
             "name": "spatie/laravel-package-tools",
@@ -5025,16 +5025,16 @@
         },
         {
             "name": "spatie/robots-txt",
-            "version": "2.7.3",
+            "version": "2.7.4",
             "source": {
                 "type": "git",
                 "url": "https://github.com/spatie/robots-txt.git",
-                "reference": "4dea640b4bd63448a27e8a69cebe5a2a3128f9ae"
+                "reference": "fcfb3cea2acf9dac538c44280d6e66a0530c4cf6"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/spatie/robots-txt/zipball/4dea640b4bd63448a27e8a69cebe5a2a3128f9ae",
-                "reference": "4dea640b4bd63448a27e8a69cebe5a2a3128f9ae",
+                "url": "https://api.github.com/repos/spatie/robots-txt/zipball/fcfb3cea2acf9dac538c44280d6e66a0530c4cf6",
+                "reference": "fcfb3cea2acf9dac538c44280d6e66a0530c4cf6",
                 "shasum": ""
             },
             "require": {
@@ -5069,7 +5069,7 @@
             ],
             "support": {
                 "issues": "https://github.com/spatie/robots-txt/issues",
-                "source": "https://github.com/spatie/robots-txt/tree/2.7.3"
+                "source": "https://github.com/spatie/robots-txt/tree/2.7.4"
             },
             "funding": [
                 {
@@ -5081,8 +5081,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-12-23T09:51:46+00:00",
-            "published-time": "2026-12-23T09:51:51+00:00"
+            "time": "2026-12-24T10:27:04+00:00",
+            "published-time": "2026-12-24T10:30:45+00:00"
         },
         {
             "name": "spatie/security-advisories-health-check",
@@ -11268,16 +11268,16 @@
         },
         {
             "name": "phpunit/php-code-coverage",
-            "version": "14.7.0",
+            "version": "14.7.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/sebastianbergmann/php-code-coverage.git",
-                "reference": "230cfdb723b368f9447e52d923ca5b87d5b8540e"
+                "reference": "022e3b1a89074124fb67c4f5fb64bfe93ba6b3b1"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/sebastianbergmann/php-code-coverage/zipball/230cfdb723b368f9447e52d923ca5b87d5b8540e",
-                "reference": "230cfdb723b368f9447e52d923ca5b87d5b8540e",
+                "url": "https://api.github.com/repos/sebastianbergmann/php-code-coverage/zipball/022e3b1a89074124fb67c4f5fb64bfe93ba6b3b1",
+                "reference": "022e3b1a89074124fb67c4f5fb64bfe93ba6b3b1",
                 "shasum": ""
             },
             "require": {
@@ -11295,7 +11295,7 @@
                 "sebastian/version": "^7.1.0"
             },
             "require-dev": {
-                "phpunit/phpunit": "^13.5.4"
+                "phpunit/phpunit": "^13.5.5"
             },
             "suggest": {
                 "ext-pcov": "PHP extension that provides line coverage",
@@ -11333,7 +11333,7 @@
             "support": {
                 "issues": "https://github.com/sebastianbergmann/php-code-coverage/issues",
                 "security": "https://github.com/sebastianbergmann/php-code-coverage/security/policy",
-                "source": "https://github.com/sebastianbergmann/php-code-coverage/tree/14.7.0"
+                "source": "https://github.com/sebastianbergmann/php-code-coverage/tree/14.7.2"
             },
             "funding": [
                 {
@@ -11349,8 +11349,8 @@
                     "type": "thanks_dev"
                 }
             ],
-            "time": "2026-12-22T12:25:22+00:00",
-            "published-time": "2026-12-22T12:28:51+00:00"
+            "time": "2026-12-25T11:13:58+00:00",
+            "published-time": "2026-12-25T11:15:41+00:00"
         },
         {
             "name": "phpunit/php-file-iterator",
@@ -12354,26 +12354,26 @@
         },
         {
             "name": "sebastian/global-state",
-            "version": "9.0.1",
+            "version": "9.0.3",
             "source": {
                 "type": "git",
                 "url": "https://github.com/sebastianbergmann/global-state.git",
-                "reference": "ba68ba79da690cf7eddefd3ce5b78b20b9ba9945"
+                "reference": "4ea9e9a1af3cdab9ed0129c6e96fe10af5e0a946"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/sebastianbergmann/global-state/zipball/ba68ba79da690cf7eddefd3ce5b78b20b9ba9945",
-                "reference": "ba68ba79da690cf7eddefd3ce5b78b20b9ba9945",
+                "url": "https://api.github.com/repos/sebastianbergmann/global-state/zipball/4ea9e9a1af3cdab9ed0129c6e96fe10af5e0a946",
+                "reference": "4ea9e9a1af3cdab9ed0129c6e96fe10af5e0a946",
                 "shasum": ""
             },
             "require": {
                 "php": ">=8.4",
-                "sebastian/object-reflector": "^6.0",
-                "sebastian/recursion-context": "^8.0"
+                "sebastian/object-reflector": "^6.1.0",
+                "sebastian/recursion-context": "^8.0.1"
             },
             "require-dev": {
                 "ext-dom": "*",
-                "phpunit/phpunit": "^13.1.13"
+                "phpunit/phpunit": "^13.5.5"
             },
             "type": "library",
             "extra": {
@@ -12404,7 +12404,7 @@
             "support": {
                 "issues": "https://github.com/sebastianbergmann/global-state/issues",
                 "security": "https://github.com/sebastianbergmann/global-state/security/policy",
-                "source": "https://github.com/sebastianbergmann/global-state/tree/9.0.1"
+                "source": "https://github.com/sebastianbergmann/global-state/tree/9.0.3"
             },
             "funding": [
                 {
@@ -12418,14 +12418,10 @@
                 {
                     "url": "https://thanks.dev/u/gh/sebastianbergmann",
                     "type": "thanks_dev"
-                },
-                {
-                    "url": "https://tidelift.com/funding/github/packagist/sebastian/global-state",
-                    "type": "tidelift"
                 }
             ],
-            "time": "2026-06-01T15:11:33+00:00",
-            "published-time": "2026-06-01T15:20:45+00:00"
+            "time": "2026-12-25T11:13:07+00:00",
+            "published-time": "2026-12-25T11:15:26+00:00"
         },
         {
             "name": "sebastian/lines-of-code",
