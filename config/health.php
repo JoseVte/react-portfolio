@@ -56,10 +56,10 @@ return [
          * When checks start failing, you could potentially end up getting
          * a notification every minute.
          *
-         * With this setting, notifications are throttled. By default, you'll
-         * only get one notification per hour.
+         * With this setting, notifications are throttled. Keep persistent
+         * health failures to at most two email notifications per day.
          */
-        'throttle_notifications_for_minutes' => 60,
+        'throttle_notifications_for_minutes' => 720,
         'throttle_notifications_key' => 'health:latestNotificationSentAt:',
 
         /*
